@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>CV page</title>
+</head>
+
+<body>
+    <header class="header">
+        <img src="assets/images.jpg" alt="avatar" class="avatar">
+        <h1 class="header__title">Ivan Ivanov | CV page</h1>
+        <h2 class="header__subtitle">Frontend developer</h2>
+    </header>
+    <main>
+        <section class="skills">
+            <h3>Skills</h3>
+            <details>
+                <summary>Skills list: </summary>
+                <ul>
+                    <li>1. JavaScript</li>
+                    <li>2. HTML</li>
+                    <li>3. CSS</li>
+                    <li>3. React</li>
+                    <li>3. Typescript</li>
+                </ul>
+            </details>
+        </section>
+        <article class="article">
+            <h4>Short article about me: </h4>
+            <p class="article__content">
+                Далеко-далеко за словесными горами в стране гласных и согласных живут рыбные тексты. Несколько одна,
+                точках рот запятой то грамматики толку текстами его которое скатился обеспечивает пояс свой это снова
+                подзаголовок она буквенных деревни сих на берегу ему! Скатился текста пояс ipsum предложения если
+                правилами живет свое там рыбного вопроса страна решила строчка встретил имени ему, грамматики
+                безорфографичный своих единственное продолжил грустный рот семь снова родного! Вскоре живет взобравшись
+                единственное одна гор напоивший? Курсивных.
+
+            </p>
+        </article>
+        <section class="gallary">
+            <img src="assets/code_img.jpg" alt="code_img" class="galarry-img">
+            <img src="assets/code_img.jpg" alt="code_img" class="galarry-img">
+            <img src="assets/code_img.jpg" alt="code_img" class="galarry-img">
+        </section>
+        <hr class="separator">
+        <section class="videos">
+            <iframe class="my-video" src="https://www.youtube.com/embed/bxl_qi72tMU"
+                title="HTML для начинающих за 33 минуты"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+            </iframe>
+        </section>
+        <section class="hobbies">
+            <details>
+                <summary>Hobbies</summary>
+                <ol>
+                    <li>Skiing</li>
+                    <li>Video editing</li>
+                    <li>Audio books</li>
+                </ol>
+            </details>
+        </section>
+        <hr class="separator">
+        <section class="education">
+            <table class="education__table">
+                <thead>
+                    <tr>
+                        <th>School / University</th>
+                        <th>Profession</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>IT shool 1</td>
+                        <td>Angular Developer</td>
+                        <td>2019</td>
+                    </tr>
+                    <tr>
+                        <td>IT shool 2</td>
+                        <td>React Developer</td>
+                        <td>2020</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section class="quote">
+            <blockquote>
+                Действия - единственный путь к успеху
+            </blockquote>
+        </section>
+        <section class="interaction">
+            <form action="https://ya.ru" class="form" method="get" target="_blank">
+                <fieldset>
+                    <legend>Ask me anything</legend>
+                    <label for="firstNameID">First Name: </label>
+                    <input type="text" id="firstNameID" name="fistName">
+                    <br><br>
+                    <label for="lastNameID">Last Name: </label>
+                    <input type="text" id="lastNameID" name="lastName">
+                    <br><br>
+                    <label for="emailID">Email: </label>
+                    <input type="email" id="emailID" name="email">
+                    <br><br>
+                    <label for="descID">Type something: </label>
+                    <br>
+                    <textarea id="descID" cols="30" rows="10" name="description"
+                        placeholder="i am waiting for..."></textarea>
+                    <br><br>
+                    <input type="submit" value="Submit form">
+                </fieldset>
+            </form>
+        </section>
+    </main>
+    <br>
+    <footer>
+        <address class="address">
+            <a href="mailto:it_proger@mail.ru">it_proger@mail.ru</a>
+            <br><br>
+            <a href="tel:+998941234567">+998941234567</a>
+        </address>
+    </footer>
+</body>
+
+</html>
